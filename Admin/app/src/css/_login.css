@@ -1,0 +1,24 @@
+.cont-login{
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  padding: 25px;
+  width: max-content;
+  margin: 50px auto;
+}
+.cont-login > div {
+  margin: 5px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cont-login > div > * {
+  width: 100%;
+}
+.cont-login > div > input {
+  padding: 5px;
+}

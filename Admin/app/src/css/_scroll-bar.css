@@ -1,0 +1,20 @@
+/* Ancho del scrollbar */
+*::-webkit-scrollbar {
+  width: 5px; /* Puedes ajustar este valor */
+}
+
+/* Color de fondo de la barra de desplazamiento */
+*::-webkit-scrollbar-track {
+  background: #ebebeb; /* Puedes cambiar el color */
+}
+
+/* Color y diseño del thumb (la parte que se mueve) */
+*::-webkit-scrollbar-thumb {
+  background: #222; /* Puedes cambiar el color */
+  border-radius: 5px; /* Bordes redondeados */
+}
+
+/* Hover sobre el thumb */
+*::-webkit-scrollbar-thumb:hover {
+  background: #555; /* Color cuando se pasa el mouse por encima */
+}

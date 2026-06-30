@@ -1,0 +1,51 @@
+#contenedor{
+  width: 100vw;
+  height: 90vh;
+  background-color: #ebebeb ;
+  position: fixed;
+  top: 10vh;
+  left: 0;
+  padding: 15px 5vw;
+  transition: all .5s;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+#contenedor.Menu{
+  width: 85vw;
+  transform: translateX(15vw);
+  padding: 15px 5vw;
+  transition: all .5s;
+}
+#contenedor.Menu-Noti{
+  width: 85vw;
+  padding: 15px 5vw;
+  transition: all .5s;
+}
+
+#contenedor.Menu.Menu-Noti{
+  width: 70vw;
+  transform: translateX(15vw);
+  padding: 15px 5vw;
+  transition: all .5s;
+}
+@media screen and (max-width: 1400px) {
+    #contenedor.Menu{
+      width: 0vw;
+      transform: translateX(15vw);
+      padding: 15px 5vw;
+      transition: all .0s;
+    }
+    #contenedor.Menu-Noti{
+      width: 0vw;
+      padding: 15px 5vw;
+      transition: all .0s;
+    }
+
+    #contenedor.Menu.Menu-Noti{
+      width: 0vw;
+      transform: translateX(15vw);
+      padding: 15px 5vw;
+      transition: all .0s;
+    }
+}

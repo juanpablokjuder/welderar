@@ -1,0 +1,43 @@
+*,*::before,*::after{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+body{
+  background-color: #dddddd;
+}
+#main{
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+}
+button{
+  outline: none;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+.titulo{
+  text-align: center;
+  font-size: 30px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.container-inicio{
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 2fr;
+  margin: 20px 0px;
+}
+.container-inicio>div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+}
+.bigNumber{
+  font-size: 75px;
+}
